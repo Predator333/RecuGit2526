@@ -1,4 +1,4 @@
-# web del modulo de entorno de desarrollo 
+# Web del módulo de Entornos de Desarrollo 
 
 ## Curso 2025/2026
 
