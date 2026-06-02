@@ -1,6 +1,6 @@
 # Web del módulo de Entornos de Desarrollo 
 
-## Curso 2025/2026
+### Curso 2025/2026
 
 En este repositorio encontramos la web del modulo **Entorno de Desarrollo**. Los contenidos que se tratan en este modulo son:
 
